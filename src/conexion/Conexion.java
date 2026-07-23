@@ -12,7 +12,7 @@ import java.sql.SQLException;
  * @author fiore
  */
 public class Conexion {
-    
+    //
     private static final String URL = "jdbc:sqlserver://fiorela\\SQLEXPRESs;databaseName=Sistema_Pedido_Restaurante;encrypt=true;trustServerCertificate=true;integratedSecurity=true";
 
     
